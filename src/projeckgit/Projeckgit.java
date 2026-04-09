@@ -17,6 +17,7 @@ public class Projeckgit {
         // TODO code application logic here
         System.out.println("kedua");
         System.out.println("ketiga");
+        System.out.println("keempat");
  
     }
     
