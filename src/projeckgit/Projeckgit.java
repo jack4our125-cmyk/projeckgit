@@ -16,6 +16,8 @@ public class Projeckgit {
     public static void main(String[] args) {
         // TODO code application logic here
         System.out.println("kedua");
+        System.out.println("ketiga");
+ 
     }
     
 }
